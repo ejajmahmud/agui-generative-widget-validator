@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agui-generative-widget-validator"
+version = "0.1.0"
+description = "Validates AG-UI CUSTOM and TOOL_CALL_RESULT widget trees, schemas, depth, and URL schemes"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+agui-generative-widget-validator = "agui_generative_widget_validator.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["agui_generative_widget_validator*"]
